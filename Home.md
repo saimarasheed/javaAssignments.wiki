@@ -44,68 +44,132 @@ package stack;
 
 
 public class Stack {
+
         public int[] stack=new int[10];
+
         int top;
+
       Stack()
+
       {
+
           this.top = -1;
+
       }
+
       public boolean isFull()
+
       {
+
           if(top == 10-1)
+
             //stack is full
+
            return true;
+
           else
+
               return false;
+
       }
+
     public boolean isEmpty()
+
     {
+
         if(top == -1)
+
             //stack is empty
+
           return true;
+
         else
+
             return false;
+
     }
+
     public void push(int n)
+
     {
+
         if(isFull()== true)
+
             System.out.print("stack is full");
+
         else
+
         {
+
             top = top+1;
+
             stack[top] = n;
+
         }
+
     }
+
     public void pop()
+
     {
+
         if(isEmpty() == true)
+
             System.out.print("stack is empty");
+
         else
+
         { 
+
             top = top-1;
+
         }
+
     }
+
     void display()
+
     {
+
         if(isEmpty() == true)
+
             System.out.print("stack is empty");
+
         else
+
         {
+
             System.out.println("stack elements");
+
             for(int i=top; i>=0; i--)
+
             {
+
                 System.out.println(stack[i] +" ");
+
             }
-        }   
+
+        } 
+  
     }
+
     public static void main(String[] args) {
+
         Stack obj = new Stack();
+
         obj.push(10);
+
         obj.push(20);
+
         obj.push(30);
+
         obj.pop();
+
         obj.display();
+
        
     }
+
     
 }
+
